@@ -1,2 +1,4 @@
 # Timetabler-rollver
-Tool for generating events for EventMap's Optime Timetabler in subsequent semesters
+Tool for generating events for EventMap's Optime Timetabler in subsequent semesters.
+
+It is a fully contained static file.
